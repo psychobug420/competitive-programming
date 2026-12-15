@@ -24,9 +24,10 @@ int main()
         }
     }
 
+    std::cout << std::fixed << std::setprecision(4);
     for (const auto &el : l | std::ranges::views::reverse)
     {
-        std::cout << std::format("{:.4f}", el) << std::endl;
+        std::cout << el << std::endl;
     }
 
     return 0;

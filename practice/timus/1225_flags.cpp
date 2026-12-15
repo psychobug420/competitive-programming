@@ -4,20 +4,14 @@
 #include "test_runner.h"
 #endif
 
-consteval uint64_t fib(uint64_t n)
+consteval std::array<uint64_t, 45> make_fib_table()
 {
-    if (n == 1 || n == 2)
+    std::array<uint64_t, 45> table{1, 1};
+    for (std::size_t i = 2; i < table.size(); ++i)
     {
-        return 1;
+        table[i] = table[i - 1] + table[i - 2];
     }
-
-    return fib(n - 1) + fib(n - 2);
-}
-
-template<std::size_t... I>
-consteval std::array<uint64_t, sizeof...(I)> make_fib_table(std::index_sequence<I...>)
-{
-    return { fib(I + 1)... };
+    return table;
 }
 
 int main()
@@ -29,7 +23,7 @@ int main()
     std::cin.tie(nullptr);
 #endif
 
-    constexpr auto a = make_fib_table(std::make_index_sequence<45>{}); 
+    constexpr auto a = make_fib_table();
 
     uint64_t n{};
     std::cin >> n; 

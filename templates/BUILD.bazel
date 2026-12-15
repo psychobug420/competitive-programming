@@ -1,0 +1,3 @@
+load("//utils:solutions.bzl", "solutions")
+
+solutions()

@@ -1,0 +1,1 @@
+build:samples --define=sample_input=true

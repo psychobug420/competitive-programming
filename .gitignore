@@ -1,34 +1,21 @@
+# Bazel workspace symlinks
+/bazel-*
+/external
+
 # -----------------------------------------------------------------------------
-# CMake build directories (recursive)
+# Local build output
 # -----------------------------------------------------------------------------
 **/build/
 **/build-*/
-**/cmake-build-*/
 **/out/
 **/out-*/
 **/dist/
 
-# Generic CMake build artifacts
-**/CMakeFiles/
-**/CMakeCache.txt
-**/cmake_install.cmake
-**/CTestTestfile.cmake
-**/Makefile
-**/install_manifest.txt
-
-# Ninja
-**/.ninja_deps
-**/.ninja_log
-
 # -----------------------------------------------------------------------------
-# IDE-specific CMake build folders
+# Editor and IDE files
 # -----------------------------------------------------------------------------
 # CLion / JetBrains
 **/.idea/
-**/cmake-build-debug*/
-**/cmake-build-release*/
-**/cmake-build-RelWithDebInfo*/
-**/cmake-build-MinSizeRel*/
 
 # VS Code
 **/.vscode/

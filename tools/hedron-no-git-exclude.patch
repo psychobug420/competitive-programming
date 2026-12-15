@@ -1,0 +1,7 @@
+diff --git a/refresh.template.py b/refresh.template.py
+--- a/refresh.template.py
++++ b/refresh.template.py
+@@ -1398,3 +1398,2 @@ def main():
+     _ensure_cwd_is_workspace_root()
+-    _ensure_gitignore_entries_exist()
+     _ensure_external_workspaces_link_exists()

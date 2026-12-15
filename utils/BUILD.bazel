@@ -1,0 +1,21 @@
+load("@rules_cc//cc:cc_library.bzl", "cc_library")
+
+config_setting(
+    name = "sample_input",
+    define_values = {"sample_input": "true"},
+    visibility = ["//visibility:public"],
+)
+
+cc_library(
+    name = "test_runner",
+    hdrs = ["test_runner.h"],
+    includes = ["."],
+    visibility = ["//visibility:public"],
+)
+
+cc_library(
+    name = "compat_headers",
+    hdrs = ["compat/bits/stdc++.h"],
+    includes = ["compat"],
+    visibility = ["//visibility:public"],
+)
