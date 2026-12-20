@@ -16,7 +16,7 @@ int main()
     int64_t n{}, k{};
     std::cin >> n >> k;
 
-    std::cout << std::max(2ll, (2 * n + k - 1) / k) << std::endl;
+    std::cout << std::max<int64_t>(2, (2 * n + k - 1) / k) << std::endl;
 
     return 0;
 }
